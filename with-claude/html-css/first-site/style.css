@@ -1,0 +1,16 @@
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background-color: #d4cfcf;
+    max-width: 600px;
+    margin: 0 auto;
+    
+}
+
+li {
+    font-size: 18px;
+}

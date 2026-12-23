@@ -1,0 +1,37 @@
+.card{
+  text-align: center;
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dG91cmlzbXxlbnwwfHwwfHx8&auto=format&fit=crop&w=500&q=60');
+  background-size: cover;
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  margin: 20px;
+}
+
+.main-heading{
+  font-size: 50px;
+  font-weight: bold;
+  color: #080051;
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;
+  font-style: italic;
+  font-variant: small-caps;
+  font-weight: 700;
+  height: 1.2;
+}
+
+.paragraph{
+  font-size: 20px;
+  color: #012d36;
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.button{
+  background-color: #25b1cc;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
